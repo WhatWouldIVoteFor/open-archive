@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use datasets, guides, or printable kits from this archive, please cite it using this metadata."
+title: "What Would I Vote For? — Open Civic Priorities Archive"
+authors:
+  - name: "What Would I Vote For?"
+url: "https://whatwouldivotefor.org"
+repository-code: "https://github.com/whatwouldivotefor/open-archive"
+license: CC-BY-4.0
